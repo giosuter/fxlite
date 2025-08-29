@@ -1,0 +1,26 @@
+{
+  "APP": {
+    "TITLE": "FXLite - Währungsrechner",
+    "LOADING": "FXLite wird geladen…"
+  },
+  "LANGUAGE": "Sprache",
+  "LANGUAGE_EN": "Englisch",
+  "LANGUAGE_DE": "Deutsch",
+  "LANGUAGE_FR": "Französisch",
+  "LANGUAGE_IT": "Italienisch",
+  "LANGUAGE_HU": "Ungarisch",
+  "CONVERTER": {
+    "AMOUNT": "Betrag",
+    "FROM": "Von Währung",
+    "TO": "In Währung",
+    "CONVERT": "Umrechnen",
+    "RESULT_FROM": "Ausgangswährung",
+    "RESULT_TO": "Zielwährung",
+    "RESULT_RATE": "Wechselkurs",
+    "RESULT_CONVERTED": "Umgerechneter Betrag"
+  },
+  "ERROR": {
+    "API_UNAVAILABLE": "Währungsdaten sind momentan nicht verfügbar.",
+    "INVALID_INPUT": "Bitte geben Sie einen gültigen Betrag und eine gültige Währung ein."
+  }
+}

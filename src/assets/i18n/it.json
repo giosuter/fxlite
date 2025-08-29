@@ -1,0 +1,26 @@
+{
+  "APP": {
+    "TITLE": "FXLite - Convertitore di valute",
+    "LOADING": "Caricamento di FXLite…"
+  },
+  "LANGUAGE": "Lingua",
+  "LANGUAGE_EN": "Inglese",
+  "LANGUAGE_DE": "Tedesco",
+  "LANGUAGE_FR": "Francese",
+  "LANGUAGE_IT": "Italiano",
+  "LANGUAGE_HU": "Ungherese",
+  "CONVERTER": {
+    "AMOUNT": "Importo",
+    "FROM": "Valuta di partenza",
+    "TO": "Valuta di arrivo",
+    "CONVERT": "Converti",
+    "RESULT_FROM": "Valuta di partenza",
+    "RESULT_TO": "Valuta di arrivo",
+    "RESULT_RATE": "Tasso",
+    "RESULT_CONVERTED": "Importo convertito"
+  },
+  "ERROR": {
+    "API_UNAVAILABLE": "I dati delle valute non sono disponibili al momento.",
+    "INVALID_INPUT": "Inserisci un importo e una valuta validi."
+  }
+}

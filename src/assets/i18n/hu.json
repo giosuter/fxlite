@@ -1,0 +1,26 @@
+{
+  "APP": {
+    "TITLE": "FXLite - Pénzváltó",
+    "LOADING": "FXLite betöltése…"
+  },
+  "LANGUAGE": "Nyelv",
+  "LANGUAGE_EN": "Angol",
+  "LANGUAGE_DE": "Német",
+  "LANGUAGE_FR": "Francia",
+  "LANGUAGE_IT": "Olasz",
+  "LANGUAGE_HU": "Magyar",
+  "CONVERTER": {
+    "AMOUNT": "Összeg",
+    "FROM": "Forrás pénznem",
+    "TO": "Cél pénznem",
+    "CONVERT": "Átvált",
+    "RESULT_FROM": "Forrás pénznem",
+    "RESULT_TO": "Cél pénznem",
+    "RESULT_RATE": "Árfolyam",
+    "RESULT_CONVERTED": "Átváltott összeg"
+  },
+  "ERROR": {
+    "API_UNAVAILABLE": "Az árfolyam adatok jelenleg nem érhetők el.",
+    "INVALID_INPUT": "Adj meg érvényes összeget és pénznemet."
+  }
+}

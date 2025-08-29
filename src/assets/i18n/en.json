@@ -1,0 +1,26 @@
+{
+  "APP": {
+    "TITLE": "FXLite - Currency Converter",
+    "LOADING": "Loading FXLite…"
+  },
+  "LANGUAGE": "Language",
+  "LANGUAGE_EN": "English",
+  "LANGUAGE_DE": "German",
+  "LANGUAGE_FR": "French",
+  "LANGUAGE_IT": "Italian",
+  "LANGUAGE_HU": "Hungarian",
+  "CONVERTER": {
+    "AMOUNT": "Amount",
+    "FROM": "From currency",
+    "TO": "To currency",
+    "CONVERT": "Convert",
+    "RESULT_FROM": "From currency",
+    "RESULT_TO": "To currency",
+    "RESULT_RATE": "Rate",
+    "RESULT_CONVERTED": "Converted amount"
+  },
+  "ERROR": {
+    "API_UNAVAILABLE": "Currency data is currently unavailable.",
+    "INVALID_INPUT": "Please enter a valid amount and currency."
+  }
+}

@@ -1,13 +1,60 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>Fxlite</title>
-  <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <meta charset="utf-8" />
+  <title>FXLite</title>
+
+  <!-- The base href is overridden by angular.json per configuration:
+       - development: "/"
+       - production:  "/fxlite/"
+       Leave this as "/" in the file; the builder will replace it for prod. -->
+  <base href="/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d47a1" />
+
+  <!-- Favicon lives at src/assets/favicon.ico -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+  <!-- Optional: simple boot error overlay for early JS errors (can remove later) -->
+  <script>
+    (function () {
+      function show(msg) {
+        var d = document.createElement('div');
+        d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:999999;background:#fee;border-bottom:1px solid #c99;color:#900;padding:8px;font:12px/1.4 monospace;white-space:pre-wrap';
+        d.textContent='[BOOT ERROR] ' + msg;
+        document.addEventListener('DOMContentLoaded', function(){ document.body.prepend(d); });
+        try { console.error(msg); } catch (_) {}
+      }
+      window.addEventListener('error', function (e) {
+        show((e && (e.message || (e.error && e.error.message))) || String(e));
+      });
+      window.addEventListener('unhandledrejection', function (e) {
+        var r = e && e.reason;
+        show('Unhandled promise rejection: ' + (r && (r.message || r) || 'unknown'));
+      });
+    })();
+  </script>
 </head>
 <body>
-  <app-root></app-root>
+  <noscript>
+    <p style="padding:12px;background:#fee;color:#900;border-bottom:1px solid #c99;font:14px/1.4 system-ui,Arial,sans-serif;">
+      FXLite requires JavaScript to run. Please enable JavaScript and reload.
+    </p>
+  </noscript>
+
+  <!-- App shell -->
+
+  <main>
+    <!-- Angular mounts here -->
+    <app-root>
+      <div class="fx-card" style="margin-top:16px">
+        <div class="fx-title">Loading FXLite…</div>
+        <div class="skeleton" style="height:48px;margin-top:8px;"></div>
+      </div>
+    </app-root>
+  </main>
+
+  <!-- Angular will inject built scripts and styles automatically -->
 </body>
 </html>
